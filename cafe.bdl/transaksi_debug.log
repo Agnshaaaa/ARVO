@@ -1,0 +1,519 @@
+2025-12-09 12:16:00 - Request started
+Raw input: {"customer_name":"Customer Walk-in","table_number":"","order_notes":"","total":61800,"items":{"2":{"qty":1,"price":"20000","name":"Caffe Latte"},"3":{"qty":1,"price":"18000","name":"Americano"},"4":{"qty":1,"price":"22000","name":"Caramel Macchiato"}}}
+Parsed data: Array
+(
+    [customer_name] => Customer Walk-in
+    [table_number] => 
+    [order_notes] => 
+    [total] => 61800
+    [items] => Array
+        (
+            [2] => Array
+                (
+                    [qty] => 1
+                    [price] => 20000
+                    [name] => Caffe Latte
+                )
+
+            [3] => Array
+                (
+                    [qty] => 1
+                    [price] => 18000
+                    [name] => Americano
+                )
+
+            [4] => Array
+                (
+                    [qty] => 1
+                    [price] => 22000
+                    [name] => Caramel Macchiato
+                )
+
+        )
+
+)
+
+Customer: Customer Walk-in, Total: 61800, Items count: 3
+Items: Array
+(
+    [2] => Array
+        (
+            [qty] => 1
+            [price] => 20000
+            [name] => Caffe Latte
+        )
+
+    [3] => Array
+        (
+            [qty] => 1
+            [price] => 18000
+            [name] => Americano
+        )
+
+    [4] => Array
+        (
+            [qty] => 1
+            [price] => 22000
+            [name] => Caramel Macchiato
+        )
+
+)
+
+Calculated - Subtotal: 60000, Tax: 1800, Grand Total: 61800
+Transaction failed: Prepare failed: Unknown column 'nama_customer' in 'field list'
+2025-12-09 12:16:17 - Request started
+Raw input: {"customer_name":"tesa","table_number":"20","order_notes":"","total":61800,"items":{"2":{"qty":1,"price":"20000","name":"Caffe Latte"},"3":{"qty":1,"price":"18000","name":"Americano"},"4":{"qty":1,"price":"22000","name":"Caramel Macchiato"}}}
+Parsed data: Array
+(
+    [customer_name] => tesa
+    [table_number] => 20
+    [order_notes] => 
+    [total] => 61800
+    [items] => Array
+        (
+            [2] => Array
+                (
+                    [qty] => 1
+                    [price] => 20000
+                    [name] => Caffe Latte
+                )
+
+            [3] => Array
+                (
+                    [qty] => 1
+                    [price] => 18000
+                    [name] => Americano
+                )
+
+            [4] => Array
+                (
+                    [qty] => 1
+                    [price] => 22000
+                    [name] => Caramel Macchiato
+                )
+
+        )
+
+)
+
+Customer: tesa, Total: 61800, Items count: 3
+Items: Array
+(
+    [2] => Array
+        (
+            [qty] => 1
+            [price] => 20000
+            [name] => Caffe Latte
+        )
+
+    [3] => Array
+        (
+            [qty] => 1
+            [price] => 18000
+            [name] => Americano
+        )
+
+    [4] => Array
+        (
+            [qty] => 1
+            [price] => 22000
+            [name] => Caramel Macchiato
+        )
+
+)
+
+Calculated - Subtotal: 60000, Tax: 1800, Grand Total: 61800
+Transaction failed: Prepare failed: Unknown column 'nama_customer' in 'field list'
+2025-12-09 12:17:49 - Request started
+2025-12-09 12:27:37 - Request started
+Raw input: {"customer_name":"tesa","table_number":"20","order_notes":"","total":39140,"items":{"2":{"qty":1,"price":"20000","name":"Caffe Latte"},"3":{"qty":1,"price":"18000","name":"Americano"}}}
+Parsed data: Array
+(
+    [customer_name] => tesa
+    [table_number] => 20
+    [order_notes] => 
+    [total] => 39140
+    [items] => Array
+        (
+            [2] => Array
+                (
+                    [qty] => 1
+                    [price] => 20000
+                    [name] => Caffe Latte
+                )
+
+            [3] => Array
+                (
+                    [qty] => 1
+                    [price] => 18000
+                    [name] => Americano
+                )
+
+        )
+
+)
+
+Customer: tesa, Total: 39140, Items count: 2
+Items: Array
+(
+    [2] => Array
+        (
+            [qty] => 1
+            [price] => 20000
+            [name] => Caffe Latte
+        )
+
+    [3] => Array
+        (
+            [qty] => 1
+            [price] => 18000
+            [name] => Americano
+        )
+
+)
+
+Calculated - Subtotal: 38000, Tax: 1140, Grand Total: 39140
+Items for DB: Array
+(
+    [2] => Array
+        (
+            [qty] => 1
+            [price] => 20000
+            [name] => Caffe Latte
+        )
+
+    [3] => Array
+        (
+            [qty] => 1
+            [price] => 18000
+            [name] => Americano
+        )
+
+)
+
+✗ Transaction failed: Prepare failed: Unknown column 'nama_customer' in 'field list'
+2025-12-09 12:31:12 - Request started
+Raw input: {"customer_name":"Customer Walk-in","table_number":"","order_notes":"","total":33990,"items":{"1":{"qty":1,"price":"15000","name":"Espresso"},"3":{"qty":1,"price":"18000","name":"Americano"}}}
+Parsed data: Array
+(
+    [customer_name] => Customer Walk-in
+    [table_number] => 
+    [order_notes] => 
+    [total] => 33990
+    [items] => Array
+        (
+            [1] => Array
+                (
+                    [qty] => 1
+                    [price] => 15000
+                    [name] => Espresso
+                )
+
+            [3] => Array
+                (
+                    [qty] => 1
+                    [price] => 18000
+                    [name] => Americano
+                )
+
+        )
+
+)
+
+Customer: Customer Walk-in, Total: 33990, Items count: 2
+Items: Array
+(
+    [1] => Array
+        (
+            [qty] => 1
+            [price] => 15000
+            [name] => Espresso
+        )
+
+    [3] => Array
+        (
+            [qty] => 1
+            [price] => 18000
+            [name] => Americano
+        )
+
+)
+
+Calculated - Subtotal: 33000, Tax: 990, Grand Total: 33990
+Items for DB: Array
+(
+    [1] => Array
+        (
+            [qty] => 1
+            [price] => 15000
+            [name] => Espresso
+        )
+
+    [3] => Array
+        (
+            [qty] => 1
+            [price] => 18000
+            [name] => Americano
+        )
+
+)
+
+Table columns: Array
+(
+    [0] => id_transaksi
+    [1] => customer_id
+    [2] => tanggal
+    [3] => total
+    [4] => pajak
+    [5] => grand_total
+    [6] => status
+    [7] => catatan
+)
+
+✓ Transaction created with ID: 2
+Detail table columns: Array
+(
+    [0] => id_detail
+    [1] => id_transaksi
+    [2] => id_menu
+    [3] => qty
+    [4] => subtotal
+)
+
+Checking stock for menu 1: 25 available
+✓ Item 1 inserted (qty: 1)
+Checking stock for menu 3: 16 available
+✓ Item 3 inserted (qty: 1)
+✓ Transaction 2 completed successfully with 2 items
+2025-12-09 12:50:00 - Request started
+Raw input: {"customer_name":"tesa","table_number":"20","order_notes":"","total":77250,"items":{"1":{"qty":1,"price":"15000","name":"Espresso"},"2":{"qty":1,"price":"20000","name":"Caffe Latte"},"3":{"qty":1,"price":"18000","name":"Americano"},"4":{"qty":1,"price":"22000","name":"Caramel Macchiato"}}}
+Parsed data: Array
+(
+    [customer_name] => tesa
+    [table_number] => 20
+    [order_notes] => 
+    [total] => 77250
+    [items] => Array
+        (
+            [1] => Array
+                (
+                    [qty] => 1
+                    [price] => 15000
+                    [name] => Espresso
+                )
+
+            [2] => Array
+                (
+                    [qty] => 1
+                    [price] => 20000
+                    [name] => Caffe Latte
+                )
+
+            [3] => Array
+                (
+                    [qty] => 1
+                    [price] => 18000
+                    [name] => Americano
+                )
+
+            [4] => Array
+                (
+                    [qty] => 1
+                    [price] => 22000
+                    [name] => Caramel Macchiato
+                )
+
+        )
+
+)
+
+Customer: tesa, Total: 77250, Items count: 4
+Items: Array
+(
+    [1] => Array
+        (
+            [qty] => 1
+            [price] => 15000
+            [name] => Espresso
+        )
+
+    [2] => Array
+        (
+            [qty] => 1
+            [price] => 20000
+            [name] => Caffe Latte
+        )
+
+    [3] => Array
+        (
+            [qty] => 1
+            [price] => 18000
+            [name] => Americano
+        )
+
+    [4] => Array
+        (
+            [qty] => 1
+            [price] => 22000
+            [name] => Caramel Macchiato
+        )
+
+)
+
+Calculated - Subtotal: 75000, Tax: 2250, Grand Total: 77250
+Items for DB: Array
+(
+    [1] => Array
+        (
+            [qty] => 1
+            [price] => 15000
+            [name] => Espresso
+        )
+
+    [2] => Array
+        (
+            [qty] => 1
+            [price] => 20000
+            [name] => Caffe Latte
+        )
+
+    [3] => Array
+        (
+            [qty] => 1
+            [price] => 18000
+            [name] => Americano
+        )
+
+    [4] => Array
+        (
+            [qty] => 1
+            [price] => 22000
+            [name] => Caramel Macchiato
+        )
+
+)
+
+Table columns: Array
+(
+    [0] => id_transaksi
+    [1] => customer_id
+    [2] => tanggal
+    [3] => total
+    [4] => pajak
+    [5] => grand_total
+    [6] => status
+    [7] => catatan
+)
+
+✓ Transaction created with ID: 3
+Detail table columns: Array
+(
+    [0] => id_detail
+    [1] => id_transaksi
+    [2] => id_menu
+    [3] => qty
+    [4] => subtotal
+)
+
+Checking stock for menu 1: 23 available
+✓ Item 1 inserted (qty: 1)
+Checking stock for menu 2: 18 available
+✓ Item 2 inserted (qty: 1)
+Checking stock for menu 3: 14 available
+✓ Item 3 inserted (qty: 1)
+Checking stock for menu 4: 15 available
+✓ Item 4 inserted (qty: 1)
+✓ Transaction 3 completed successfully with 4 items
+2025-12-10 13:06:30 - Request started
+Raw input: {"customer_name":"tesa agri uli (122)","table_number":"10","order_notes":"less sugar","total":58710,"items":{"5":{"qty":1,"price":"19000","name":"Matcha Latte"},"10":{"qty":1,"price":"38000","name":"MilkBun"}}}
+Parsed data: Array
+(
+    [customer_name] => tesa agri uli (122)
+    [table_number] => 10
+    [order_notes] => less sugar
+    [total] => 58710
+    [items] => Array
+        (
+            [5] => Array
+                (
+                    [qty] => 1
+                    [price] => 19000
+                    [name] => Matcha Latte
+                )
+
+            [10] => Array
+                (
+                    [qty] => 1
+                    [price] => 38000
+                    [name] => MilkBun
+                )
+
+        )
+
+)
+
+Customer: tesa agri uli (122), Total: 58710, Items count: 2
+Items: Array
+(
+    [5] => Array
+        (
+            [qty] => 1
+            [price] => 19000
+            [name] => Matcha Latte
+        )
+
+    [10] => Array
+        (
+            [qty] => 1
+            [price] => 38000
+            [name] => MilkBun
+        )
+
+)
+
+Calculated - Subtotal: 57000, Tax: 1710, Grand Total: 58710
+Items for DB: Array
+(
+    [5] => Array
+        (
+            [qty] => 1
+            [price] => 19000
+            [name] => Matcha Latte
+        )
+
+    [10] => Array
+        (
+            [qty] => 1
+            [price] => 38000
+            [name] => MilkBun
+        )
+
+)
+
+Table columns: Array
+(
+    [0] => id_transaksi
+    [1] => customer_id
+    [2] => tanggal
+    [3] => total
+    [4] => pajak
+    [5] => grand_total
+    [6] => status
+    [7] => catatan
+)
+
+✓ Transaction created with ID: 4
+Detail table columns: Array
+(
+    [0] => id_detail
+    [1] => id_transaksi
+    [2] => id_menu
+    [3] => qty
+    [4] => subtotal
+)
+
+Checking stock for menu 5: 12 available
+✓ Item 5 inserted (qty: 1)
+Checking stock for menu 10: 20 available
+✓ Item 10 inserted (qty: 1)
+✓ Transaction 4 completed successfully with 2 items
